@@ -13,6 +13,7 @@ import type {
   AuthGroupRow,
   NivelRow,
   SolicitudRawRow,
+  SolicitudRawNivelTerritorialRow,
   SolicitudVistaRow,
   TipoRow,
   VwUsuarioRow,
@@ -418,6 +419,15 @@ export interface ReportesSolicitudesRawParams {
 
 /** `GET /reportes/solicitudes_raw`: array plano. */
 export type ReporteSolicitudRawRow = SolicitudRawRow
+
+export interface ReportesSolicitudesRawNivelTerritorialParams {
+  desde: string
+  hasta: string
+  destino_id?: number
+}
+
+/** `GET /reportes/solicitudes_raw_nivel_territorial`: array plano. */
+export type ReporteSolicitudRawNivelTerritorialRow = SolicitudRawNivelTerritorialRow
 
 /**
  * Fila de la vista `solicitudes` usada por el detalle de una solicitud.

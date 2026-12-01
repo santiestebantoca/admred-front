@@ -98,6 +98,11 @@ export const queryKeys = {
         listas: () => [...queryKeys.reportes.solicitudes.raw.root, 'lista'],
         lista: (filtros) => [...queryKeys.reportes.solicitudes.raw.listas(), { ...filtros }],
       },
+      rawNivelTerritorial: {
+        root: ['reportes', 'solicitudes', 'raw-nivel-territorial'],
+        listas: () => [...queryKeys.reportes.solicitudes.rawNivelTerritorial.root, 'lista'],
+        lista: (filtros) => [...queryKeys.reportes.solicitudes.rawNivelTerritorial.listas(), { ...filtros }],
+      },
       externas: {
         root: ['reportes', 'solicitudes', 'externas'],
         listas: () => [...queryKeys.reportes.solicitudes.externas.root, 'lista'],

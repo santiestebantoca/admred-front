@@ -257,3 +257,8 @@ export interface SolicitudRawRow {
   supervisor: string | null
   tramitador: string | null
 }
+
+export interface SolicitudRawNivelTerritorialRow extends SolicitudRawRow {
+  destino: string | null
+  actividad: ActividadSolicitud | null
+}

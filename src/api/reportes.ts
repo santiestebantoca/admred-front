@@ -5,6 +5,7 @@ import type {
   ReportePersonaRow,
   ReportePendientesResponse,
   ReporteSolicitudRawRow,
+  ReporteSolicitudRawNivelTerritorialRow,
   ReporteSolicitudRow,
   ReportesAreasConsultadasParams,
   ReportesCodigosParams,
@@ -12,6 +13,7 @@ import type {
   ReportesSolicitudesExternasParams,
   ReportesSolicitudesInternasParams,
   ReportesSolicitudesRawParams,
+  ReportesSolicitudesRawNivelTerritorialParams,
 } from '@/types/api'
 
 export const reportesApi = {
@@ -35,6 +37,10 @@ export const reportesApi = {
     raw: {
       getAll: (params: ReportesSolicitudesRawParams) =>
         api.get<ReporteSolicitudRawRow[]>('/reportes/solicitudes_raw', { params }).then(res => res.data),
+    },
+    rawNivelTerritorial: {
+      getAll: (params: ReportesSolicitudesRawNivelTerritorialParams) =>
+        api.get<ReporteSolicitudRawNivelTerritorialRow[]>('/reportes/solicitudes_raw_nivel_territorial', { params }).then(res => res.data),
     },
     externas: {
       getAll: (params: ReportesSolicitudesExternasParams) =>

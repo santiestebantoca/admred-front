@@ -168,7 +168,7 @@ Convenciones del backend:
 | Áreas | `GET/POST /areas/areas`, `GET/PUT/DELETE /areas/areas/:id` |
 | Tipos | `GET/POST /tipos/tipos`, `GET/PUT/DELETE /tipos/tipos/:id` |
 | Catálogos | `/destinos/destinos`, `/niveles/niveles`, `/auth_groups/auth_groups`, `/tramitadores/tramitadores`, `/consultadas/consultadas`, `/demandantes/demandantes` |
-| Reportes | `/reportes/pendientes_del_area`, `/reportes/indicadores_del_usuario`, `/reportes/buscar_codigo`, `/reportes/areas_consultadas`, `/reportes/solicitudes_externas`, `/reportes/solicitudes_internas`, `/reportes/solicitudes_raw` |
+| Reportes | `/reportes/pendientes_del_area`, `/reportes/indicadores_del_usuario`, `/reportes/buscar_codigo`, `/reportes/areas_consultadas`, `/reportes/solicitudes_externas`, `/reportes/solicitudes_internas`, `/reportes/solicitudes_raw`, `/reportes/solicitudes_raw_nivel_territorial` |
 
 ### Cliente HTTP
 

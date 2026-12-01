@@ -112,6 +112,11 @@ export function useNavigationReportes() {
           label: 'Solicitudes en bruto',
           to: { name: 'reportes-solicitudes' },
           icon: 'lucide-database'
+        },
+        {
+          label: 'Solicitudes en bruto NT',
+          to: { name: 'reportes-solicitudes-territoriales' },
+          icon: 'lucide-database'
         }
       ] : []
     ]

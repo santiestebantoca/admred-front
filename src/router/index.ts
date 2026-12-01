@@ -298,6 +298,11 @@ const routesReportes: RouteRecordRaw[] = [
         path: 'solicitudes',
         name: 'reportes-solicitudes',
         component: () => import('@/views/reportes/solicitudes/index.vue'),
+      },
+      {
+        path: 'solicitudes-territoriales',
+        name: 'reportes-solicitudes-territoriales',
+        component: () => import('@/views/reportes/solicitudes-territoriales/index.vue'),
       }
     ]
   }

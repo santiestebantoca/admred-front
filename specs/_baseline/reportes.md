@@ -33,6 +33,7 @@ Fuera de alcance: operaciones sobre solicitudes (ver `solicitudes.md`).
 | Solicitudes externas | Área AR |
 | Solicitudes internas | Área AR |
 | Solicitudes crudas (`raw`) | Área AR |
+| Solicitudes crudas nivel territorial | Área AR |
 
 La restricción AR se aplica en el backend con `Validate.auth_from_AR` y devuelve
 HTTP 403 si no se cumple. El frontend no debe ser la única barrera.
@@ -211,7 +212,22 @@ GET /reportes/solicitudes_raw?desde=&hasta=&destino_id=
 - Reporte solicitado para análisis de efectividad del Departamento de Provisión y sus
   hijas.
 
+### 3.8 Solicitudes crudas (nivel territorial)
+
+```http
+GET /reportes/solicitudes_raw_nivel_territorial?desde=&hasta=&destino_id=
+```
+
+- Requiere AR.
+- Rango por `solicitado_en`; `hasta` incluye el día completo.
+- `destino_id` es opcional; si no se envía, se usan todas las áreas de nivel 6.
+- Lee de `vw_solicitudes_raw_nivel_territorial` y ordena por código.
+- Devuelve los campos del reporte crudo más `destino` (nombre del área destino) y
+  `actividad`.
+
 ---
+
+
 
 ## 4. Reglas de negocio
 
@@ -244,6 +260,7 @@ GET /reportes/solicitudes_raw?desde=&hasta=&destino_id=
 /reportes/consultadas              reportes-consultadas
 /reportes/buscar                   reportes-buscar
 /reportes/solicitudes              reportes-solicitudes
+/reportes/solicitudes-territoriales reportes-solicitudes-territoriales
 ```
 
 Las vistas de solicitud se anidan con `rutasSolicitud(...)` para abrir el detalle sobre
